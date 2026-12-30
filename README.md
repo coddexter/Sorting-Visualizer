@@ -22,3 +22,5 @@ The files in `.vscode` use the author's install paths. Change them if yours diff
 | Up / Down | Change speed |
 | R | Shuffle |
 | Backspace | Restart with the same data |
+
+<img width="1104" height="742" alt="image" src="https://github.com/user-attachments/assets/cd49579b-c747-4017-9675-7aa0359c061d" />
